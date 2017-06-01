@@ -1,4 +1,4 @@
-Welcome to the jira-ldap-group-sync-plugin wiki!
+Welcome! Here is [**Quick Start Document**](https://bitbucket.org/scmenthusiast/jira-scm-activity-plugin/wiki/JIRA-SCM-Activity-Plugin-Quick-Start) to start using this plugin.
 
 Automatically synchronize your Active Directory security groups and email distribution lists with JIRA groups
 This plugin provides:
