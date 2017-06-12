@@ -5,3 +5,7 @@ Step-2: [**Run On-demand Sync**](https://github.com/Autodesk/jira-ldap-group-syn
 OR
 
 Step-3: [**Configure Automatic Sync**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/Configure-Automatic-Sync)
+
+OR
+
+Step-4: [**REST API for Sync**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/REST-API-for-Sync)
