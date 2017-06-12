@@ -8,4 +8,4 @@ Step-3: [**Configure Automatic Sync**](https://github.com/Autodesk/jira-ldap-gro
 
 OR
 
-Step-4: [**REST API for Sync**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/REST-API-for-Sync)
+Step-4: [**REST API to Sync**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/REST-API-to-Sync)
