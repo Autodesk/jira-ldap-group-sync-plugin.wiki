@@ -1,11 +1,11 @@
 Welcome! Here is [**Quick Start Document**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/Quick-Start-Document) to start using this plugin.
 
-Synchronize automatically or On-demand basis, your Active Directory security groups and email distribution lists with JIRA groups
+Synchronize automatically or On-demand basis, your Active Directory or LDAP security groups and email distribution lists with JIRA groups
 
 This plugin provides:
-- Service Schedule within JIRA to sync mapped email distribution list and security groups
-- Run Sync Console to sync on demand basis
-- REST API to trigger Sync from CLI
+- Service Schedule within JIRA to sync mapped email distribution list and LDAP security groups
+- Run Sync Console to sync for On-demand basis
+- REST API to trigger to Sync from CLI and for Self Service
 - Supports one level depth nested email distribution list and security groups
 
 Notes:
