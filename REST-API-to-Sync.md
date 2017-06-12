@@ -6,7 +6,7 @@ $
 ```
 
 
-### REST API to Sync LDAP Groups (Self Service - Anyone can execute)
+### REST API to Sync LDAP Groups (Self Service - Any JIRA user can execute)
 URI - http://localhost:8080/rest/ldapgroupsync/1.0/run/self/sync/{ldap-group}
 ```
 $ curl -u "admin:admin" -XPOST http://localhost:8080/rest/ldapgroupsync/1.0/run/self/sync/asrd.bre.staff
