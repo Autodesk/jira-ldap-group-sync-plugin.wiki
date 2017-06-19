@@ -1,4 +1,4 @@
-![LDAP Groups Sync for JIRA](https://raw.githubusercontent.com/Autodesk/jira-ldap-group-sync-plugin/master/src/main/resources/images/passing.svg)
+![LDAP Groups Sync for JIRA](https://raw.githubusercontent.com/Autodesk/jira-ldap-group-sync-plugin/master/src/main/resources/images/passing.png)
 
 Welcome! Here is [**Quick Start Document**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/Quick-Start-Document) to start using this plugin.
 
