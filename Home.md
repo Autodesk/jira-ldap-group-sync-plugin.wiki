@@ -1,3 +1,5 @@
+![LDAP Groups Sync for JIRA](https://raw.githubusercontent.com/Autodesk/jira-ldap-group-sync-plugin/master/src/main/resources/images/passing.svg)
+
 Welcome! Here is [**Quick Start Document**](https://github.com/Autodesk/jira-ldap-group-sync-plugin/wiki/Quick-Start-Document) to start using this plugin.
 
 Synchronize automatically or On-demand basis, your Active Directory or LDAP security groups and email distribution lists with JIRA groups
